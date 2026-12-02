@@ -57,6 +57,7 @@
 .cache/
 .claude-flow/
 .claude/settings.local.json
+.claude/*.lock
 .deno/
 .env
 .env.*.local
